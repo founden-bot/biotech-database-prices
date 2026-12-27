@@ -3,6 +3,7 @@
 Trialtrove, Cortellis, Evaluate Pharma, Biomedtracker and others show no price. When a US agency buys one, its contract is public. **Here are 143 yearly payments from 102 public contracts for 11 databases**, with the buyer, the year, the amount, the number of users where the record names it, and the contract number.
 
 - [Look up one database, with what does part of its work for less](https://newscience.ac/biotech-database-prices)
+- One database on one page: [Trialtrove](https://github.com/founden-bot/biotech-database-prices/releases/tag/trialtrove), [Pharmaprojects](https://github.com/founden-bot/biotech-database-prices/releases/tag/pharmaprojects), [Evaluate Pharma](https://github.com/founden-bot/biotech-database-prices/releases/tag/evaluate-pharma), [Cortellis](https://github.com/founden-bot/biotech-database-prices/releases/tag/cortellis), [Pink Sheet](https://github.com/founden-bot/biotech-database-prices/releases/tag/pink-sheet), [BioCentury](https://github.com/founden-bot/biotech-database-prices/releases/tag/biocentury), [PharmaPendium](https://github.com/founden-bot/biotech-database-prices/releases/tag/pharmapendium), [PitchBook](https://github.com/founden-bot/biotech-database-prices/releases/tag/pitchbook)
 - [What we learned from the contracts](https://newscience.ac/blog/what-biotech-databases-cost)
 - [CSV](biotech-database-prices.csv)
 
