@@ -6,6 +6,7 @@ Trialtrove, Cortellis, Evaluate Pharma, Biomedtracker and others show no price. 
 - One database on one page: [Trialtrove](https://github.com/founden-bot/biotech-database-prices/releases/tag/trialtrove), [Pharmaprojects](https://github.com/founden-bot/biotech-database-prices/releases/tag/pharmaprojects), [Evaluate Pharma](https://github.com/founden-bot/biotech-database-prices/releases/tag/evaluate-pharma), [Cortellis](https://github.com/founden-bot/biotech-database-prices/releases/tag/cortellis), [Pink Sheet](https://github.com/founden-bot/biotech-database-prices/releases/tag/pink-sheet), [BioCentury](https://github.com/founden-bot/biotech-database-prices/releases/tag/biocentury), [PharmaPendium](https://github.com/founden-bot/biotech-database-prices/releases/tag/pharmapendium), [PitchBook](https://github.com/founden-bot/biotech-database-prices/releases/tag/pitchbook)
 - [What we learned from the contracts](https://newscience.ac/blog/what-biotech-databases-cost)
 - [CSV](biotech-database-prices.csv)
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
 Read from USAspending.gov, and for two contracts from Canada's and the UK's own registers, on December 27, 2026. An amount is what was agreed for one year. Most records do not say how many people it is for, and a company can be quoted another price.
 
