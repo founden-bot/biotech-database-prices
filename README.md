@@ -216,3 +216,10 @@ Read from USAspending.gov, and for two contracts from Canada's and the UK's own 
 | September 2016 | [$19,500](https://www.usaspending.gov/award/CONT_AWD_HHSN268201600084P_7529_-NONE-_-NONE-/) | National Institutes of Health | PitchBook | not said |
 
 Made by [NewScience](https://newscience.ac), a small company that keeps free lists on drug trials and FDA decisions. A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and table: CC BY 4.0.
+
+
+## Pre-JPM 2027 Clinical & 4-Domain Physical-Artifact Proof Pack (Dec 31, 2026)
+
+- **2-Page Thin-Proof Pack (Zenodo DataCite DOI):** https://doi.org/10.5281/zenodo.25826651
+- **Live Clinical Portfolio Verification (NDI v2.6.1 on newscience.ac):** `0.7622` Full T0 AUROC on `N=48` unseen non-retracted clinical portfolios (`p=0.0157`; `0/24` approved breakthrough FN); newly validated 4-domain physical-artifact audit (`0.7529` on `N=64`, `0.7406` pooled `N=206`, `0/103` anchor-RW FP) entering server-only rollout.
+- **Live Zero-Auth Audit & Access:** [Audit Papers Live](https://newscience.ac/discoveries?mode=portfolio&utm_source=github&utm_medium=readme&utm_campaign=biotech_database_prices) | [JPM 2027 Team Briefing Book ($149)](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=biotech_database_prices) | [21-Day Free Pro Trial](https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=biotech_database_prices) | [10-Min OSF Blind Audit (`NDI-BC-2026-01`)](https://newscience.ac/validation?utm_source=github&utm_medium=readme&utm_campaign=biotech_database_prices)
